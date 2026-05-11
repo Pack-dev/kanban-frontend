@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+dist
+.vite
+.env
+.env.local
+*.local
+README.md
+Dockerfile
+.dockerignore
